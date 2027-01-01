@@ -1,0 +1,109 @@
+{
+  "item": {
+    "id": "com.lucaswenbo.mechanics",
+    "restype": "quick_app",
+    "name": "腕上机械馆",
+    "description": "⚙️ 腕上机械馆\n\n把一座可以动手探索的机械博物馆，装进你的手腕。\n\n齿轮为什么能够反向传动？陀飞轮是如何工作的？发动机里的活塞又是怎样运动的？\n\n现在，你可以亲手探索这些机械结构。\n\n🔧 四大互动机械模型\n\n- 行星齿轮组：切换固定部件，观察齿轮传动关系。\n- 陀飞轮：探索精密机械腕表的运转原理。\n- 斯特林发动机：观察冷热双缸联动与气体流向。\n- 四冲程发动机：逐步了解进气、压缩、做功和排气全过程。\n\n ✨ 特色功能\n\n- 自由拆解与组装机械模型\n- 点击查看零件及原理说明\n- 0.25× 至 2× 四档速度调节\n- 暂停与单步演示，每次前进 10°\n- 自动适配多种屏幕布局\n- 离线运行，无需登录，无广告\n\n从一颗齿轮到一台发动机，探索机械运转背后的奥秘。\n\n*模型为机械原理示意。*",
+    "preview": [
+      "media/01-parts.jpg",
+      "media/02-reverse.jpg",
+      "media/03-tourbillon.jpg",
+      "media/04-stirling.jpg",
+      "media/05-engine.jpg"
+    ],
+    "icon": "media/Mechanics-icon.png",
+    "cover": "media/Mechanics-band.jpg",
+    "author": [
+      {
+        "name": "boluwwww",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [],
+  "downloads": {
+    "xmrw5": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmrw5xring": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmrw6": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb10": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb10nfc": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb10p": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb11nfc": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb11": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb9": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmb9p": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws3": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws4xring": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws441": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws4": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws541": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    },
+    "xmws5": {
+      "version": "0.2.1",
+      "file_name": "downloads/com.lucaswenbo.mechanics.release.0.2.1-1.rpk",
+      "versionCode": 3
+    }
+  },
+  "ext": {
+    "enableAstroBoxCreatorFeatures": true
+  }
+}
